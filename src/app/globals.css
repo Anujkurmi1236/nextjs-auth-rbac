@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  background-color: #f7f6f3;
+  color: #12141a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e4e2dc;
+  border-radius: 10px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.875rem;
+  padding: 0.55rem 1rem;
+  transition: transform 0.05s ease, opacity 0.15s ease;
+  cursor: pointer;
+}
+.btn:active {
+  transform: scale(0.98);
+}
+.btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.btn-primary {
+  background: #3e63dd;
+  color: white;
+}
+.btn-primary:hover:not(:disabled) {
+  background: #3654bf;
+}
+.btn-danger {
+  background: #d64545;
+  color: white;
+}
+.btn-danger:hover:not(:disabled) {
+  background: #b93a3a;
+}
+.btn-ghost {
+  background: transparent;
+  color: #12141a;
+  border: 1px solid #d8d5cc;
+}
+.btn-ghost:hover:not(:disabled) {
+  background: #eeece5;
+}
+
+.field {
+  width: 100%;
+  border: 1px solid #d8d5cc;
+  border-radius: 8px;
+  padding: 0.6rem 0.75rem;
+  font-size: 0.9rem;
+  background: white;
+}
+.field:focus {
+  outline: 2px solid #3e63dd;
+  outline-offset: 1px;
+}
+
+.label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #5b5a54;
+  margin-bottom: 0.3rem;
+  display: block;
+}
+
+.badge {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  padding: 0.15rem 0.5rem;
+  border-radius: 999px;
+}
+.badge-admin {
+  background: #fde8d7;
+  color: #a3540f;
+}
+.badge-user {
+  background: #e7ecfc;
+  color: #3e63dd;
+}
